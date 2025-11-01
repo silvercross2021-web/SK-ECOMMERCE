@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catalogue - NEXUS SHOP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/layout.css">
+  <link rel="stylesheet" href="styles/components.css">
+  <link rel="stylesheet" href="styles/animations.css">
+  <style>
+    .catalog-header {
+      padding: var(--spacing-2xl) 0 var(--spacing-xl);
+      text-align: center;
+    }
+    
+    .catalog-controls {
+      display: flex;
+      gap: var(--spacing-md);
+      margin-bottom: var(--spacing-xl);
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+    }
+    
+    .filters-wrapper {
+      display: flex;
+      gap: var(--spacing-sm);
+      flex-wrap: wrap;
+    }
+    
+    .filter-btn {
+      padding: 0.625rem 1.25rem;
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius-lg);
+      color: var(--text-secondary);
+      font-weight: 500;
+      transition: all var(--transition-base);
+      cursor: pointer;
+    }
+    
+    .filter-btn:hover {
+      border-color: var(--neon-violet);
+      color: var(--text-primary);
+    }
+    
+    .sort-select {
+      padding: 0.625rem 1.25rem;
+      background: var(--glass-bg);
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius-lg);
+      color: var(--text-primary);
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+  <input type="checkbox" id="menu-toggle-checkbox" aria-label="Toggle menu">
+  
+  <header class="header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="logo">⚡ NEXUS</a>
+        <nav class="nav" role="navigation">
+          <ul class="nav-links">
+            <li><a href="index.html" class="nav-link">Accueil</a></li>
+            <li><a href="catalog.html" class="nav-link">Catalogue</a></li>
+            <li><a href="index.html#collections" class="nav-link">Collections</a></li>
+            <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="nav-icons">
+          <a href="search_results.html" class="btn-icon" aria-label="Search">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+            </svg>
+          </a>
+          <a href="account_login.html" class="btn-icon" aria-label="Account">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>
+            </svg>
+          </a>
+          <a href="cart_with_items.html" class="btn-icon" aria-label="Cart">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+            </svg>
+            <span class="badge">3</span>
+          </a>
+        </div>
+        <label for="menu-toggle-checkbox" class="menu-toggle" aria-label="Toggle navigation menu">
+          <span></span><span></span><span></span>
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="catalog-header">
+      <div class="container">
+        <h1>Catalogue Complet</h1>
+        <p style="font-size: 1.125rem; color: var(--text-secondary);">Découvrez notre sélection premium de produits</p>
+      </div>
+    </section>
+
+    <section class="section-sm">
+      <div class="container">
+        <div class="catalog-controls">
+          <div class="filters-wrapper">
+            <a href="catalog_filtered.html" class="filter-btn">Tous les produits</a>
+            <a href="catalog_filtered.html" class="filter-btn">Audio</a>
+            <a href="catalog_filtered.html" class="filter-btn">Montres</a>
+            <a href="catalog_filtered.html" class="filter-btn">Accessoires</a>
+            <a href="catalog_filtered.html" class="filter-btn">Chaussures</a>
+          </div>
+          <select class="sort-select" aria-label="Trier par">
+            <option>Trier par</option>
+            <option>Prix croissant</option>
+            <option>Prix décroissant</option>
+            <option>Nouveautés</option>
+            <option>Meilleures ventes</option>
+          </select>
+        </div>
+
+        <div class="grid grid-4">
+          <a href="product.html" class="product-card fade-in-up">
+            <div class="product-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&q=80" alt="Casque Pro X1" class="product-image" loading="lazy">
+              <span class="product-badge">Nouveau</span>
+            </div>
+            <div class="product-info">
+              <div class="product-category">Audio</div>
+              <h3 class="product-title">Casque Pro X1</h3>
+              <div class="product-rating">
+                <div class="stars">
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 80%"></span>
+                </div>
+                <span class="rating-count">(128)</span>
+              </div>
+              <div class="product-price">
+                <span class="price-current">249€</span>
+                <span class="price-original">299€</span>
+              </div>
+            </div>
+          </a>
+
+          <a href="product.html" class="product-card fade-in-up">
+            <div class="product-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=80" alt="SmartWatch Elite" class="product-image" loading="lazy">
+              <span class="product-badge">-20%</span>
+            </div>
+            <div class="product-info">
+              <div class="product-category">Montres</div>
+              <h3 class="product-title">SmartWatch Elite</h3>
+              <div class="product-rating">
+                <div class="stars">
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 50%"></span>
+                </div>
+                <span class="rating-count">(89)</span>
+              </div>
+              <div class="product-price">
+                <span class="price-current">399€</span>
+                <span class="price-original">499€</span>
+              </div>
+            </div>
+          </a>
+
+          <a href="product.html" class="product-card fade-in-up">
+            <div class="product-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=600&q=80" alt="Lunettes Solaris" class="product-image" loading="lazy">
+            </div>
+            <div class="product-info">
+              <div class="product-category">Accessoires</div>
+              <h3 class="product-title">Lunettes Solaris</h3>
+              <div class="product-rating">
+                <div class="stars">
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 100%"></span>
+                </div>
+                <span class="rating-count">(203)</span>
+              </div>
+              <div class="product-price">
+                <span class="price-current">129€</span>
+              </div>
+            </div>
+          </a>
+
+          <a href="product.html" class="product-card fade-in-up">
+            <div class="product-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=600&q=80" alt="Urban Sneakers" class="product-image" loading="lazy">
+              <span class="product-badge">Tendance</span>
+            </div>
+            <div class="product-info">
+              <div class="product-category">Chaussures</div>
+              <h3 class="product-title">Urban Sneakers</h3>
+              <div class="product-rating">
+                <div class="stars">
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 0%"></span>
+                </div>
+                <span class="rating-count">(156)</span>
+              </div>
+              <div class="product-price">
+                <span class="price-current">189€</span>
+              </div>
+            </div>
+          </a>
+
+          <a href="product.html" class="product-card fade-in-up">
+            <div class="product-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1546868871-7041f2a55e12?w=600&q=80" alt="Sac cuir premium" class="product-image" loading="lazy">
+            </div>
+            <div class="product-info">
+              <div class="product-category">Accessoires</div>
+              <h3 class="product-title">Sac Cuir Deluxe</h3>
+              <div class="product-rating">
+                <div class="stars">
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 70%"></span>
+                </div>
+                <span class="rating-count">(94)</span>
+              </div>
+              <div class="product-price">
+                <span class="price-current">349€</span>
+              </div>
+            </div>
+          </a>
+
+          <a href="product.html" class="product-card fade-in-up">
+            <div class="product-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1588423771073-b8903fbb85b5?w=600&q=80" alt="Écouteurs sans fil" class="product-image" loading="lazy">
+              <span class="product-badge">-15%</span>
+            </div>
+            <div class="product-info">
+              <div class="product-category">Audio</div>
+              <h3 class="product-title">Écouteurs AirPro</h3>
+              <div class="product-rating">
+                <div class="stars">
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 90%"></span>
+                </div>
+                <span class="rating-count">(312)</span>
+              </div>
+              <div class="product-price">
+                <span class="price-current">169€</span>
+                <span class="price-original">199€</span>
+              </div>
+            </div>
+          </a>
+
+          <a href="product.html" class="product-card fade-in-up">
+            <div class="product-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600&q=80" alt="Chaussures cuir" class="product-image" loading="lazy">
+            </div>
+            <div class="product-info">
+              <div class="product-category">Chaussures</div>
+              <h3 class="product-title">Derby Classique</h3>
+              <div class="product-rating">
+                <div class="stars">
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 40%"></span>
+                </div>
+                <span class="rating-count">(67)</span>
+              </div>
+              <div class="product-price">
+                <span class="price-current">279€</span>
+              </div>
+            </div>
+          </a>
+
+          <a href="product.html" class="product-card fade-in-up">
+            <div class="product-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1600185365483-26d7a4cc7519?w=600&q=80" alt="Montre analogique" class="product-image" loading="lazy">
+              <span class="product-badge">Nouveau</span>
+            </div>
+            <div class="product-info">
+              <div class="product-category">Montres</div>
+              <h3 class="product-title">Chrono Master</h3>
+              <div class="product-rating">
+                <div class="stars">
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 100%"></span>
+                </div>
+                <span class="rating-count">(178)</span>
+              </div>
+              <div class="product-price">
+                <span class="price-current">599€</span>
+              </div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-column">
+          <h4>⚡ NEXUS SHOP</h4>
+          <p style="color: var(--text-muted); margin-top: var(--spacing-sm);">Votre destination premium pour des produits d'exception.</p>
+        </div>
+        <div class="footer-column">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="catalog.html" class="footer-link">Catalogue</a></li>
+            <li><a href="index.html#collections" class="footer-link">Collections</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Compte</h4>
+          <ul class="footer-links">
+            <li><a href="account_login.html" class="footer-link">Connexion</a></li>
+            <li><a href="account_register.html" class="footer-link">Inscription</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Support</h4>
+          <ul class="footer-links">
+            <li><a href="#" class="footer-link">FAQ</a></li>
+            <li><a href="#" class="footer-link">Service client</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 NEXUS SHOP. Pure HTML/CSS.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
