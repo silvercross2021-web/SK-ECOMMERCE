@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mes Produits - Vendeur - NEXUS SHOP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/layout.css">
+  <link rel="stylesheet" href="styles/components.css">
+  <link rel="stylesheet" href="styles/animations.css">
+  <style>
+    .vendor-layout{display:grid;grid-template-columns:250px 1fr;gap:var(--spacing-2xl)}
+    .vendor-nav{background:var(--glass-bg);backdrop-filter:blur(8px);border:1px solid var(--glass-border);border-radius:var(--radius-lg);padding:var(--spacing-md);position:sticky;top:var(--spacing-lg)}
+    .vendor-nav a{display:flex;align-items:center;gap:var(--spacing-sm);padding:var(--spacing-sm) var(--spacing-md);border-radius:var(--radius-md);color:var(--text-secondary);transition:all var(--transition-fast);margin-bottom:0.25rem}
+    .vendor-nav a:hover{background:var(--glass-bg);color:var(--text-primary)}
+    .vendor-nav a.active{background:var(--neon-violet);color:white}
+    @media(max-width:968px){.vendor-layout{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div style="padding:var(--spacing-lg);">
+    <div class="container">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:var(--spacing-2xl);flex-wrap:wrap;gap:var(--spacing-md);">
+        <h1>⚡ Mes Produits</h1>
+        <a href="vendor_create_product.html" class="btn btn-primary">Ajouter un produit</a>
+      </div>
+      
+      <div class="vendor-layout">
+        <nav class="vendor-nav">
+          <a href="vendor_dashboard.html">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+            Dashboard
+          </a>
+          <a href="vendor_products_list.html" class="active">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+            Mes produits
+          </a>
+          <a href="vendor_orders.html">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+            Commandes
+          </a>
+          <a href="vendor_login.html">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><polyline points="16 17 21 12 16 7"/><line x1="21" y1="12" x2="9" y2="12"/></svg>
+            Déconnexion
+          </a>
+        </nav>
+        
+        <div>
+          <div class="glass-card">
+            <div style="overflow-x:auto;">
+              <table style="width:100%;border-collapse:collapse;">
+                <thead>
+                  <tr style="border-bottom:1px solid var(--glass-border);">
+                    <th style="text-align:left;padding:var(--spacing-sm);color:var(--text-muted);font-weight:600;font-size:0.875rem;">Produit</th>
+                    <th style="text-align:left;padding:var(--spacing-sm);color:var(--text-muted);font-weight:600;font-size:0.875rem;">Prix</th>
+                    <th style="text-align:left;padding:var(--spacing-sm);color:var(--text-muted);font-weight:600;font-size:0.875rem;">Stock</th>
+                    <th style="text-align:left;padding:var(--spacing-sm);color:var(--text-muted);font-weight:600;font-size:0.875rem;">Statut</th>
+                    <th style="text-align:left;padding:var(--spacing-sm);color:var(--text-muted);font-weight:600;font-size:0.875rem;">Actions</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr style="border-bottom:1px solid var(--glass-border);">
+                    <td style="padding:var(--spacing-sm);">
+                      <div style="display:flex;align-items:center;gap:var(--spacing-md);">
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=60&q=80" alt="Casque" style="width:50px;height:50px;object-fit:cover;border-radius:var(--radius-sm);">
+                        <div>
+                          <p style="font-weight:600;margin:0;">Casque Pro X1</p>
+                          <p style="color:var(--text-muted);font-size:0.875rem;margin:0;">Audio</p>
+                        </div>
+                      </div>
+                    </td>
+                    <td style="padding:var(--spacing-sm);font-weight:700;color:var(--neon-violet);">249€</td>
+                    <td style="padding:var(--spacing-sm);">45</td>
+                    <td style="padding:var(--spacing-sm);"><span class="badge badge-success">Actif</span></td>
+                    <td style="padding:var(--spacing-sm);">
+                      <div style="display:flex;gap:0.5rem;">
+                        <a href="vendor_product_edit.html" class="btn-icon" style="width:36px;height:36px;" aria-label="Éditer">
+                          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+                        </a>
+                        <button class="btn-icon" style="width:36px;height:36px;border-color:var(--accent-warm);" aria-label="Supprimer">
+                          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr style="border-bottom:1px solid var(--glass-border);">
+                    <td style="padding:var(--spacing-sm);">
+                      <div style="display:flex;align-items:center;gap:var(--spacing-md);">
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=60&q=80" alt="Montre" style="width:50px;height:50px;object-fit:cover;border-radius:var(--radius-sm);">
+                        <div>
+                          <p style="font-weight:600;margin:0;">SmartWatch Elite</p>
+                          <p style="color:var(--text-muted);font-size:0.875rem;margin:0;">Montres</p>
+                        </div>
+                      </div>
+                    </td>
+                    <td style="padding:var(--spacing-sm);font-weight:700;color:var(--neon-violet);">399€</td>
+                    <td style="padding:var(--spacing-sm);">12</td>
+                    <td style="padding:var(--spacing-sm);"><span class="badge badge-success">Actif</span></td>
+                    <td style="padding:var(--spacing-sm);">
+                      <div style="display:flex;gap:0.5rem;">
+                        <a href="vendor_product_edit.html" class="btn-icon" style="width:36px;height:36px;" aria-label="Éditer">
+                          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+                        </a>
+                        <button class="btn-icon" style="width:36px;height:36px;border-color:var(--accent-warm);" aria-label="Supprimer">
+                          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td style="padding:var(--spacing-sm);">
+                      <div style="display:flex;align-items:center;gap:var(--spacing-md);">
+                        <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=60&q=80" alt="Lunettes" style="width:50px;height:50px;object-fit:cover;border-radius:var(--radius-sm);">
+                        <div>
+                          <p style="font-weight:600;margin:0;">Lunettes Solaris</p>
+                          <p style="color:var(--text-muted);font-size:0.875rem;margin:0;">Accessoires</p>
+                        </div>
+                      </div>
+                    </td>
+                    <td style="padding:var(--spacing-sm);font-weight:700;color:var(--neon-violet);">129€</td>
+                    <td style="padding:var(--spacing-sm);color:var(--accent-warm);">3</td>
+                    <td style="padding:var(--spacing-sm);"><span class="badge badge-success">Actif</span></td>
+                    <td style="padding:var(--spacing-sm);">
+                      <div style="display:flex;gap:0.5rem;">
+                        <a href="vendor_product_edit.html" class="btn-icon" style="width:36px;height:36px;" aria-label="Éditer">
+                          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 4H4a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 0 1 3 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+                        </a>
+                        <button class="btn-icon" style="width:36px;height:36px;border-color:var(--accent-warm);" aria-label="Supprimer">
+                          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="3 6 5 6 21 6"/><path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/></svg>
+                        </button>
+                      </div>
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
