@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vendeur - Connexion - NEXUS SHOP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/layout.css">
+  <link rel="stylesheet" href="styles/components.css">
+  <link rel="stylesheet" href="styles/animations.css">
+  <style>
+    .auth-container{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:var(--spacing-2xl)}
+    .auth-box{max-width:450px;width:100%;background:var(--glass-bg);backdrop-filter:blur(12px);border:1px solid var(--glass-border);border-radius:var(--radius-xl);padding:var(--spacing-2xl)}
+  </style>
+</head>
+<body>
+  <main><section class="auth-container">
+    <div class="auth-box fade-in-up">
+      <div style="text-align:center;margin-bottom:var(--spacing-xl);">
+        <h1 style="margin-bottom:var(--spacing-sm);">Espace Vendeur</h1>
+        <p style="color:var(--text-secondary);">Accédez à votre tableau de bord vendeur</p>
+      </div>
+      
+      <form>
+        <div class="form-group"><label class="form-label">Email vendeur</label><input type="email" class="form-input" placeholder="vendeur@nexus.com" required></div>
+        <div class="form-group"><label class="form-label">Mot de passe</label><input type="password" class="form-input" placeholder="••••••••" required></div>
+        <a href="vendor_dashboard.html" class="btn btn-primary" style="width:100%;">Se connecter</a>
+      </form>
+      
+      <p style="text-align:center;margin-top:var(--spacing-lg);color:var(--text-secondary);font-size:0.875rem;">
+        <a href="index.html" style="color:var(--neon-violet);font-weight:600;">Retour au site</a>
+      </p>
+    </div>
+  </section></main>
+</body>
+</html>

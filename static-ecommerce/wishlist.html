@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ma Wishlist - NEXUS SHOP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/layout.css">
+  <link rel="stylesheet" href="styles/components.css">
+  <link rel="stylesheet" href="styles/animations.css">
+</head>
+<body>
+  <input type="checkbox" id="menu-toggle-checkbox" aria-label="Toggle menu">
+  <header class="header"><div class="container"><div class="header-inner">
+    <a href="index.html" class="logo">⚡ NEXUS</a>
+    <nav class="nav" role="navigation"><ul class="nav-links">
+      <li><a href="index.html" class="nav-link">Accueil</a></li>
+      <li><a href="catalog.html" class="nav-link">Catalogue</a></li>
+    </ul></nav>
+    <div class="nav-icons">
+      <a href="profile_orders.html" class="btn-icon" aria-label="Account">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+      </a>
+      <a href="cart_with_items.html" class="btn-icon" aria-label="Cart">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+        <span class="badge">3</span>
+      </a>
+    </div>
+    <label for="menu-toggle-checkbox" class="menu-toggle" aria-label="Toggle navigation menu"><span></span><span></span><span></span></label>
+  </div></div></header>
+
+  <main><section class="section"><div class="container">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:var(--spacing-xl);flex-wrap:wrap;gap:var(--spacing-md);">
+      <div>
+        <h1 style="margin-bottom:0.5rem;">Ma Wishlist</h1>
+        <p style="color:var(--text-secondary);margin:0;">5 produits sauvegardés</p>
+      </div>
+      <button class="btn btn-primary">Tout ajouter au panier</button>
+    </div>
+    
+    <div class="grid grid-4">
+      <div class="product-card fade-in-up">
+        <div class="product-image-wrapper">
+          <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&q=80" alt="Casque Pro X1" class="product-image" loading="lazy">
+          <button class="btn-icon" style="position:absolute;top:12px;right:12px;background:var(--accent-warm);border-color:var(--accent-warm);" aria-label="Retirer de la wishlist">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="white" stroke="white" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </button>
+        </div>
+        <div class="product-info">
+          <div class="product-category">Audio</div>
+          <h3 class="product-title">Casque Pro X1</h3>
+          <div class="product-rating">
+            <div class="stars">
+              <span class="star" style="--fill:100%"></span>
+              <span class="star" style="--fill:100%"></span>
+              <span class="star" style="--fill:100%"></span>
+              <span class="star" style="--fill:100%"></span>
+              <span class="star" style="--fill:80%"></span>
+            </div>
+            <span class="rating-count">(128)</span>
+          </div>
+          <div class="product-price">
+            <span class="price-current">249€</span>
+            <span class="price-original">299€</span>
+          </div>
+          <a href="product.html" class="btn btn-primary" style="width:100%;margin-top:var(--spacing-sm);">Voir le produit</a>
+        </div>
+      </div>
+      
+      <div class="product-card fade-in-up">
+        <div class="product-image-wrapper">
+          <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=80" alt="SmartWatch Elite" class="product-image" loading="lazy">
+          <button class="btn-icon" style="position:absolute;top:12px;right:12px;background:var(--accent-warm);border-color:var(--accent-warm);" aria-label="Retirer de la wishlist">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="white" stroke="white" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </button>
+        </div>
+        <div class="product-info">
+          <div class="product-category">Montres</div>
+          <h3 class="product-title">SmartWatch Elite</h3>
+          <div class="product-rating">
+            <div class="stars">
+              <span class="star" style="--fill:100%"></span>
+              <span class="star" style="--fill:100%"></span>
+              <span class="star" style="--fill:100%"></span>
+              <span class="star" style="--fill:100%"></span>
+              <span class="star" style="--fill:50%"></span>
+            </div>
+            <span class="rating-count">(89)</span>
+          </div>
+          <div class="product-price">
+            <span class="price-current">399€</span>
+            <span class="price-original">499€</span>
+          </div>
+          <a href="product.html" class="btn btn-primary" style="width:100%;margin-top:var(--spacing-sm);">Voir le produit</a>
+        </div>
+      </div>
+      
+      <div class="product-card fade-in-up">
+        <div class="product-image-wrapper">
+          <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=600&q=80" alt="Lunettes Solaris" class="product-image" loading="lazy">
+          <button class="btn-icon" style="position:absolute;top:12px;right:12px;background:var(--accent-warm);border-color:var(--accent-warm);" aria-label="Retirer de la wishlist">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="white" stroke="white" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </button>
+        </div>
+        <div class="product-info">
+          <div class="product-category">Accessoires</div>
+          <h3 class="product-title">Lunettes Solaris</h3>
+          <div class="product-rating">
+            <div class="stars">
+              <span class="star" style="--fill:100%"></span>
+              <span class="star" style="--fill:100%"></span>
+              <span class="star" style="--fill:100%"></span>
+              <span class="star" style="--fill:100%"></span>
+              <span class="star" style="--fill:100%"></span>
+            </div>
+            <span class="rating-count">(203)</span>
+          </div>
+          <div class="product-price">
+            <span class="price-current">129€</span>
+          </div>
+          <a href="product.html" class="btn btn-primary" style="width:100%;margin-top:var(--spacing-sm);">Voir le produit</a>
+        </div>
+      </div>
+      
+      <div class="product-card fade-in-up">
+        <div class="product-image-wrapper">
+          <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=600&q=80" alt="Urban Sneakers" class="product-image" loading="lazy">
+          <button class="btn-icon" style="position:absolute;top:12px;right:12px;background:var(--accent-warm);border-color:var(--accent-warm);" aria-label="Retirer de la wishlist">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="white" stroke="white" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </button>
+        </div>
+        <div class="product-info">
+          <div class="product-category">Chaussures</div>
+          <h3 class="product-title">Urban Sneakers</h3>
+          <div class="product-rating">
+            <div class="stars">
+              <span class="star" style="--fill:100%"></span>
+              <span class="star" style="--fill:100%"></span>
+              <span class="star" style="--fill:100%"></span>
+              <span class="star" style="--fill:100%"></span>
+              <span class="star" style="--fill:0%"></span>
+            </div>
+            <span class="rating-count">(156)</span>
+          </div>
+          <div class="product-price">
+            <span class="price-current">189€</span>
+          </div>
+          <a href="product.html" class="btn btn-primary" style="width:100%;margin-top:var(--spacing-sm);">Voir le produit</a>
+        </div>
+      </div>
+      
+      <div class="product-card fade-in-up">
+        <div class="product-image-wrapper">
+          <img src="https://images.unsplash.com/photo-1588423771073-b8903fbb85b5?w=600&q=80" alt="Écouteurs AirPro" class="product-image" loading="lazy">
+          <button class="btn-icon" style="position:absolute;top:12px;right:12px;background:var(--accent-warm);border-color:var(--accent-warm);" aria-label="Retirer de la wishlist">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="white" stroke="white" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+          </button>
+        </div>
+        <div class="product-info">
+          <div class="product-category">Audio</div>
+          <h3 class="product-title">Écouteurs AirPro</h3>
+          <div class="product-rating">
+            <div class="stars">
+              <span class="star" style="--fill:100%"></span>
+              <span class="star" style="--fill:100%"></span>
+              <span class="star" style="--fill:100%"></span>
+              <span class="star" style="--fill:100%"></span>
+              <span class="star" style="--fill:90%"></span>
+            </div>
+            <span class="rating-count">(312)</span>
+          </div>
+          <div class="product-price">
+            <span class="price-current">169€</span>
+            <span class="price-original">199€</span>
+          </div>
+          <a href="product.html" class="btn btn-primary" style="width:100%;margin-top:var(--spacing-sm);">Voir le produit</a>
+        </div>
+      </div>
+    </div>
+  </div></section></main>
+
+  <footer class="footer"><div class="container"><div class="footer-bottom"><p>&copy; 2025 NEXUS SHOP.</p></div></div></footer>
+</body>
+</html>
