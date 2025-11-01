@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mon Panier - NEXUS SHOP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/layout.css">
+  <link rel="stylesheet" href="styles/components.css">
+  <link rel="stylesheet" href="styles/animations.css">
+  <style>
+    .cart-layout {
+      display: grid;
+      grid-template-columns: 2fr 1fr;
+      gap: var(--spacing-2xl);
+      align-items: start;
+    }
+    
+    .cart-item {
+      display: grid;
+      grid-template-columns: 100px 1fr auto;
+      gap: var(--spacing-md);
+      padding: var(--spacing-lg);
+      background: var(--glass-bg);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius-lg);
+      margin-bottom: var(--spacing-md);
+      transition: all var(--transition-base);
+    }
+    
+    .cart-item:hover {
+      border-color: var(--neon-violet);
+    }
+    
+    .cart-item-image {
+      width: 100px;
+      height: 100px;
+      object-fit: cover;
+      border-radius: var(--radius-md);
+    }
+    
+    .cart-item-info {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    
+    .cart-item-actions {
+      display: flex;
+      align-items: center;
+      gap: var(--spacing-sm);
+    }
+    
+    .cart-summary {
+      position: sticky;
+      top: 100px;
+      background: var(--glass-bg);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius-lg);
+      padding: var(--spacing-lg);
+    }
+    
+    .summary-row {
+      display: flex;
+      justify-content: space-between;
+      padding: var(--spacing-sm) 0;
+    }
+    
+    .summary-total {
+      border-top: 2px solid var(--glass-border);
+      margin-top: var(--spacing-md);
+      padding-top: var(--spacing-md);
+      font-size: 1.5rem;
+      font-weight: 700;
+    }
+    
+    @media (max-width: 968px) {
+      .cart-layout {
+        grid-template-columns: 1fr;
+      }
+      
+      .cart-summary {
+        position: static;
+      }
+    }
+  </style>
+</head>
+<body>
+  <input type="checkbox" id="menu-toggle-checkbox" aria-label="Toggle menu">
+  
+  <header class="header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="logo">⚡ NEXUS</a>
+        <nav class="nav" role="navigation">
+          <ul class="nav-links">
+            <li><a href="index.html" class="nav-link">Accueil</a></li>
+            <li><a href="catalog.html" class="nav-link">Catalogue</a></li>
+            <li><a href="index.html#collections" class="nav-link">Collections</a></li>
+            <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+        <div class="nav-icons">
+          <a href="search_results.html" class="btn-icon" aria-label="Search">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/>
+            </svg>
+          </a>
+          <a href="account_login.html" class="btn-icon" aria-label="Account">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>
+            </svg>
+          </a>
+          <a href="cart_with_items.html" class="btn-icon" aria-label="Cart">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/>
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+            </svg>
+            <span class="badge">3</span>
+          </a>
+        </div>
+        <label for="menu-toggle-checkbox" class="menu-toggle" aria-label="Toggle navigation menu">
+          <span></span><span></span><span></span>
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h1 style="margin-bottom: var(--spacing-xl);">Mon Panier (3)</h1>
+        
+        <div class="cart-layout">
+          <div>
+            <!-- Cart Item 1 -->
+            <div class="cart-item fade-in-up">
+              <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=200&q=80" alt="Casque Pro X1" class="cart-item-image">
+              
+              <div class="cart-item-info">
+                <div>
+                  <h3 style="margin-bottom: 0.25rem;">Casque Pro X1</h3>
+                  <p style="color: var(--text-muted); font-size: 0.875rem;">Couleur: Noir</p>
+                </div>
+                
+                <div class="cart-item-actions">
+                  <div class="qty-controls" style="background: var(--bg-800); padding: 0.375rem 0.75rem;">
+                    <span class="qty-btn" style="width: 24px; height: 24px; font-size: 0.875rem;">-</span>
+                    <span class="qty-display" style="font-size: 1rem; min-width: 30px;">1</span>
+                    <span class="qty-btn" style="width: 24px; height: 24px; font-size: 0.875rem;">+</span>
+                  </div>
+                  
+                  <button class="btn-icon" style="width: 40px; height: 40px; background: transparent; border-color: var(--accent-warm);" aria-label="Supprimer">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <polyline points="3 6 5 6 21 6"/>
+                      <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+              
+              <div style="text-align: right;">
+                <p style="font-size: 1.5rem; font-weight: 700; background: var(--brand-gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">249€</p>
+              </div>
+            </div>
+            
+            <!-- Cart Item 2 -->
+            <div class="cart-item fade-in-up">
+              <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=200&q=80" alt="SmartWatch Elite" class="cart-item-image">
+              
+              <div class="cart-item-info">
+                <div>
+                  <h3 style="margin-bottom: 0.25rem;">SmartWatch Elite</h3>
+                  <p style="color: var(--text-muted); font-size: 0.875rem;">Taille: 42mm</p>
+                </div>
+                
+                <div class="cart-item-actions">
+                  <div class="qty-controls" style="background: var(--bg-800); padding: 0.375rem 0.75rem;">
+                    <span class="qty-btn" style="width: 24px; height: 24px; font-size: 0.875rem;">-</span>
+                    <span class="qty-display" style="font-size: 1rem; min-width: 30px;">1</span>
+                    <span class="qty-btn" style="width: 24px; height: 24px; font-size: 0.875rem;">+</span>
+                  </div>
+                  
+                  <button class="btn-icon" style="width: 40px; height: 40px; background: transparent; border-color: var(--accent-warm);" aria-label="Supprimer">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <polyline points="3 6 5 6 21 6"/>
+                      <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+              
+              <div style="text-align: right;">
+                <p style="font-size: 1.5rem; font-weight: 700; background: var(--brand-gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">399€</p>
+              </div>
+            </div>
+            
+            <!-- Cart Item 3 -->
+            <div class="cart-item fade-in-up">
+              <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=200&q=80" alt="Lunettes Solaris" class="cart-item-image">
+              
+              <div class="cart-item-info">
+                <div>
+                  <h3 style="margin-bottom: 0.25rem;">Lunettes Solaris</h3>
+                  <p style="color: var(--text-muted); font-size: 0.875rem;">Modèle: Classique</p>
+                </div>
+                
+                <div class="cart-item-actions">
+                  <div class="qty-controls" style="background: var(--bg-800); padding: 0.375rem 0.75rem;">
+                    <span class="qty-btn" style="width: 24px; height: 24px; font-size: 0.875rem;">-</span>
+                    <span class="qty-display" style="font-size: 1rem; min-width: 30px;">1</span>
+                    <span class="qty-btn" style="width: 24px; height: 24px; font-size: 0.875rem;">+</span>
+                  </div>
+                  
+                  <button class="btn-icon" style="width: 40px; height: 40px; background: transparent; border-color: var(--accent-warm);" aria-label="Supprimer">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <polyline points="3 6 5 6 21 6"/>
+                      <path d="M19 6v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6m3 0V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+              
+              <div style="text-align: right;">
+                <p style="font-size: 1.5rem; font-weight: 700; background: var(--brand-gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">129€</p>
+              </div>
+            </div>
+            
+            <a href="catalog.html" class="btn btn-ghost" style="margin-top: var(--spacing-md);">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <line x1="19" y1="12" x2="5" y2="12"/>
+                <polyline points="12 19 5 12 12 5"/>
+              </svg>
+              Continuer mes achats
+            </a>
+          </div>
+          
+          <!-- Summary -->
+          <div class="cart-summary">
+            <h3 style="margin-bottom: var(--spacing-md);">Récapitulatif</h3>
+            
+            <div class="summary-row">
+              <span style="color: var(--text-secondary);">Sous-total</span>
+              <span style="font-weight: 600;">777€</span>
+            </div>
+            
+            <div class="summary-row">
+              <span style="color: var(--text-secondary);">Livraison</span>
+              <span style="font-weight: 600; color: var(--neon-cyan);">Gratuite</span>
+            </div>
+            
+            <div class="summary-row summary-total">
+              <span>Total</span>
+              <span style="background: var(--brand-gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;">777€</span>
+            </div>
+            
+            <a href="checkout_step1_address.html" class="btn btn-primary" style="width: 100%; margin-top: var(--spacing-lg);">Procéder au paiement</a>
+            
+            <div style="margin-top: var(--spacing-lg); padding-top: var(--spacing-lg); border-top: 1px solid var(--glass-border);">
+              <p style="font-size: 0.875rem; color: var(--text-muted); margin-bottom: var(--spacing-sm);">Code promo</p>
+              <form style="display: flex; gap: var(--spacing-sm);">
+                <input type="text" class="form-input" placeholder="PROMO2025" style="flex: 1;">
+                <a href="cart_coupon_applied.html" class="btn btn-outline">Appliquer</a>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-column">
+          <h4>⚡ NEXUS SHOP</h4>
+          <p style="color: var(--text-muted); margin-top: var(--spacing-sm);">Votre destination premium.</p>
+        </div>
+        <div class="footer-column">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="catalog.html" class="footer-link">Catalogue</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Compte</h4>
+          <ul class="footer-links">
+            <li><a href="account_login.html" class="footer-link">Connexion</a></li>
+          </ul>
+        </div>
+        <div class="footer-column">
+          <h4>Support</h4>
+          <ul class="footer-links">
+            <li><a href="#" class="footer-link">FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 NEXUS SHOP.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
