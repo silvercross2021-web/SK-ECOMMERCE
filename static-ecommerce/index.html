@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shop premium products with cutting-edge design and neon aesthetics">
+  <title>NEXUS SHOP - Premium E-commerce</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/layout.css">
+  <link rel="stylesheet" href="styles/components.css">
+  <link rel="stylesheet" href="styles/animations.css">
+  
+  <style>
+    /* Hero Section Specific */
+    .hero {
+      position: relative;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      padding: var(--spacing-3xl) 0;
+    }
+    
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      background: radial-gradient(circle at 30% 20%, rgba(124, 58, 237, 0.15) 0%, transparent 50%),
+                  radial-gradient(circle at 70% 80%, rgba(59, 130, 246, 0.15) 0%, transparent 50%);
+      z-index: 0;
+    }
+    
+    .hero-content {
+      position: relative;
+      z-index: 10;
+      text-align: center;
+      max-width: 900px;
+      margin: 0 auto;
+    }
+    
+    .hero h1 {
+      font-size: clamp(3rem, 8vw, 5rem);
+      margin-bottom: var(--spacing-md);
+      line-height: 1.1;
+    }
+    
+    .hero-cta {
+      display: flex;
+      gap: var(--spacing-md);
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-top: var(--spacing-xl);
+    }
+    
+    /* Features Grid */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: var(--spacing-lg);
+    }
+    
+    .feature-card {
+      text-align: center;
+      padding: var(--spacing-xl);
+    }
+    
+    .feature-icon {
+      width: 80px;
+      height: 80px;
+      margin: 0 auto var(--spacing-md);
+      background: var(--brand-gradient);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+    }
+    
+    /* Newsletter */
+    .newsletter {
+      text-align: center;
+      padding: var(--spacing-3xl);
+      background: var(--glass-bg);
+      backdrop-filter: blur(8px);
+      border: 1px solid var(--glass-border);
+      border-radius: var(--radius-xl);
+      margin: var(--spacing-3xl) 0;
+    }
+    
+    .newsletter-form {
+      display: flex;
+      gap: var(--spacing-sm);
+      max-width: 500px;
+      margin: var(--spacing-lg) auto 0;
+    }
+    
+    .newsletter-form input {
+      flex: 1;
+    }
+  </style>
+</head>
+<body>
+  <!-- Mobile Menu Toggle (CSS-only) -->
+  <input type="checkbox" id="menu-toggle-checkbox" aria-label="Toggle menu">
+  
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <div class="header-inner">
+        <a href="index.html" class="logo">⚡ NEXUS</a>
+        
+        <nav class="nav" role="navigation">
+          <ul class="nav-links">
+            <li><a href="index.html" class="nav-link">Accueil</a></li>
+            <li><a href="catalog.html" class="nav-link">Catalogue</a></li>
+            <li><a href="#collections" class="nav-link">Collections</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+        
+        <div class="nav-icons">
+          <a href="search_results.html" class="btn-icon" aria-label="Search">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8"/>
+              <path d="m21 21-4.35-4.35"/>
+            </svg>
+          </a>
+          <a href="account_login.html" class="btn-icon" aria-label="Account">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+              <circle cx="12" cy="7" r="4"/>
+            </svg>
+          </a>
+          <a href="cart_with_items.html" class="btn-icon" aria-label="Cart">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="9" cy="21" r="1"/>
+              <circle cx="20" cy="21" r="1"/>
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+            </svg>
+            <span class="badge">3</span>
+          </a>
+        </div>
+        
+        <label for="menu-toggle-checkbox" class="menu-toggle" aria-label="Toggle navigation menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Hero Section -->
+    <section class="hero animated-gradient">
+      <div class="container">
+        <div class="hero-content fade-in-up">
+          <h1 class="neon-text">Découvrez le futur du shopping</h1>
+          <p style="font-size: 1.25rem; margin-bottom: 0;">Des produits premium avec un design d'exception</p>
+          <div class="hero-cta">
+            <a href="catalog.html" class="btn btn-primary">Explorer le catalogue</a>
+            <a href="#collections" class="btn btn-outline">Voir les collections</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-title">
+          <h2>Pourquoi choisir NEXUS</h2>
+          <p>Une expérience shopping révolutionnaire</p>
+        </div>
+        
+        <div class="features-grid">
+          <div class="glass-card feature-card fade-in-up">
+            <div class="feature-icon">🚀</div>
+            <h3>Livraison Ultra-Rapide</h3>
+            <p>Recevez vos produits en 24-48h partout en France</p>
+          </div>
+          
+          <div class="glass-card feature-card fade-in-up">
+            <div class="feature-icon">🔒</div>
+            <h3>Paiement Sécurisé</h3>
+            <p>Transactions cryptées et protection des données garantie</p>
+          </div>
+          
+          <div class="glass-card feature-card fade-in-up">
+            <div class="feature-icon">💎</div>
+            <h3>Qualité Premium</h3>
+            <p>Produits soigneusement sélectionnés et certifiés</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="section" id="collections">
+      <div class="container">
+        <div class="section-title">
+          <h2>Produits en vedette</h2>
+          <p>Nos meilleures ventes du moment</p>
+        </div>
+        
+        <div class="grid grid-4">
+          <a href="product.html" class="product-card fade-in-up">
+            <div class="product-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&q=80" alt="Casque audio premium" class="product-image" loading="lazy">
+              <span class="product-badge">Nouveau</span>
+            </div>
+            <div class="product-info">
+              <div class="product-category">Audio</div>
+              <h3 class="product-title">Casque Pro X1</h3>
+              <div class="product-rating">
+                <div class="stars">
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 80%"></span>
+                </div>
+                <span class="rating-count">(128)</span>
+              </div>
+              <div class="product-price">
+                <span class="price-current">249€</span>
+                <span class="price-original">299€</span>
+              </div>
+            </div>
+          </a>
+          
+          <a href="product.html" class="product-card fade-in-up">
+            <div class="product-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600&q=80" alt="Montre connectée" class="product-image" loading="lazy">
+              <span class="product-badge">-20%</span>
+            </div>
+            <div class="product-info">
+              <div class="product-category">Montres</div>
+              <h3 class="product-title">SmartWatch Elite</h3>
+              <div class="product-rating">
+                <div class="stars">
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 50%"></span>
+                </div>
+                <span class="rating-count">(89)</span>
+              </div>
+              <div class="product-price">
+                <span class="price-current">399€</span>
+                <span class="price-original">499€</span>
+              </div>
+            </div>
+          </a>
+          
+          <a href="product.html" class="product-card fade-in-up">
+            <div class="product-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=600&q=80" alt="Lunettes de soleil" class="product-image" loading="lazy">
+            </div>
+            <div class="product-info">
+              <div class="product-category">Accessoires</div>
+              <h3 class="product-title">Lunettes Solaris</h3>
+              <div class="product-rating">
+                <div class="stars">
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 100%"></span>
+                </div>
+                <span class="rating-count">(203)</span>
+              </div>
+              <div class="product-price">
+                <span class="price-current">129€</span>
+              </div>
+            </div>
+          </a>
+          
+          <a href="product.html" class="product-card fade-in-up">
+            <div class="product-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?w=600&q=80" alt="Sneakers premium" class="product-image" loading="lazy">
+              <span class="product-badge">Tendance</span>
+            </div>
+            <div class="product-info">
+              <div class="product-category">Chaussures</div>
+              <h3 class="product-title">Urban Sneakers</h3>
+              <div class="product-rating">
+                <div class="stars">
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 100%"></span>
+                  <span class="star" style="--fill: 0%"></span>
+                </div>
+                <span class="rating-count">(156)</span>
+              </div>
+              <div class="product-price">
+                <span class="price-current">189€</span>
+              </div>
+            </div>
+          </a>
+        </div>
+        
+        <div style="text-align: center; margin-top: var(--spacing-xl);">
+          <a href="catalog.html" class="btn btn-primary">Voir tout le catalogue</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="section-sm">
+      <div class="container">
+        <div class="newsletter">
+          <h2>Restez informé</h2>
+          <p>Inscrivez-vous pour recevoir nos offres exclusives et nouveautés</p>
+          <form class="newsletter-form" action="index.html" method="get">
+            <input type="email" placeholder="Votre email" class="form-input" required>
+            <button type="submit" class="btn btn-primary">S'inscrire</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-column">
+          <h4>⚡ NEXUS SHOP</h4>
+          <p style="color: var(--text-muted); margin-top: var(--spacing-sm);">Votre destination premium pour des produits d'exception avec un design futuriste.</p>
+        </div>
+        
+        <div class="footer-column">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="catalog.html" class="footer-link">Catalogue</a></li>
+            <li><a href="#collections" class="footer-link">Collections</a></li>
+            <li><a href="#" class="footer-link">Nouveautés</a></li>
+            <li><a href="#" class="footer-link">Promotions</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-column">
+          <h4>Compte</h4>
+          <ul class="footer-links">
+            <li><a href="account_login.html" class="footer-link">Connexion</a></li>
+            <li><a href="account_register.html" class="footer-link">Inscription</a></li>
+            <li><a href="profile_orders.html" class="footer-link">Mes commandes</a></li>
+            <li><a href="wishlist.html" class="footer-link">Ma wishlist</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-column">
+          <h4>Support</h4>
+          <ul class="footer-links">
+            <li><a href="#" class="footer-link">FAQ</a></li>
+            <li><a href="#" class="footer-link">Service client</a></li>
+            <li><a href="#" class="footer-link">Livraison</a></li>
+            <li><a href="#" class="footer-link">Retours</a></li>
+          </ul>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2025 NEXUS SHOP. Design ultra-moderne en HTML/CSS pur. Aucun JavaScript.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
